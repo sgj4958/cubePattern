@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title></title>
+  <style>
+	* {
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box;
+	}
+	html, body {width: 100%; height: 100%;}
+	body {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		flex-direction: column;
+	}
+
+	:root {
+		--backgroundSize: 20px;
+		--colorA: #aaa;
+		--colorB: #fff;
+		--colorC: #ccc;
+	}
+
+	body {
+		background: 
+			repeating-conic-gradient(from 300deg, transparent 0 120deg, var(--colorB) 120deg 180deg) calc(var(--backgroundSize) / 2) calc(var(--backgroundSize) / 2 * tan(60deg)), 
+			repeating-conic-gradient(var(--colorA) 0 60deg, var(--colorB) 60deg 120deg, var(--colorC) 120deg 180deg);
+		background-size: var(--backgroundSize) calc(var(--backgroundSize) * tan(60deg)); 
+
+		.pattern {
+			position: absolute;
+			top: 0;
+			left: 0;
+			border: 1px solid red;
+			width: var(--backgroundSize);
+			height: calc(var(--backgroundSize) * tan(60deg));
+		}
+	}
+  </style>
+</head>
+<body>
+
+	<div class="pattern"></div>
+
+</body>
+<script>
+</script>
+</html>
